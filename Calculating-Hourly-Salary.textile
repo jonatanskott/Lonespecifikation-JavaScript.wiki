@@ -1,0 +1,11 @@
+To calculate a monthly salary, you will need the hourly wage, amount of working hours, your tax, name and ID. You will also need the date the salary will be paid.
+
+Steps:
+
+1: Make sure the Timlön tab is selected.
+2: Enter your hourly wage and in the field under enter amount of working hours.
+3: Fill in your first name and last name in the two inputs under.
+4: Enter your unique ID.
+5: Select the date the money will be paid.
+6: Finally, select the tax.
+7: Press Gå vidare to see the result.
