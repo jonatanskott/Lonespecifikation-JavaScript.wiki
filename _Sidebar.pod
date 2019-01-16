@@ -1,6 +1,0 @@
-<div class="sidebar" style="display: flex; flex-flow: column; background-color="#217e95";">
-<a href="#">Side</a>
-
-
-
-</div>
