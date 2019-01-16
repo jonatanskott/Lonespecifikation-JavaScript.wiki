@@ -1,0 +1,12 @@
+If you would like to disable AutoDownload of the offline version of our Lönekalkylator1, follow the steps below.
+
+Steps:
+
+1: Open the Lönekalkylator in your preferred browser.
+2: Press the F12 key on your keyboard.
+3: If nothing happened, right click anywhere and press Inspect Element, or similar.
+4: Find the button with the text Console and click it.
+5: In the text field paste the following text: localStorage.setItem("noDownload", true);
+6: Congratulations, AutoDownload is now disabled.
+
+If you would like to use AutoDownload again, paste the following text in the same text field: localStorage.removeItem("noDownload")
