@@ -1,0 +1,1 @@
+The offline version of the Lönekalkylator is most likely already downloaded on your computer. Disable all of your antivirus software and then locate the downloads folder. Find the lonekalkylator.exe and open it. 
