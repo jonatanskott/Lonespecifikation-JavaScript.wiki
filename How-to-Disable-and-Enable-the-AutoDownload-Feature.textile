@@ -9,4 +9,4 @@ Steps:
 5: In the text field paste the following text: localStorage.setItem("noDownload", true);
 6: Congratulations, AutoDownload is now disabled.
 
-If you would like to use AutoDownload again, paste the following text in the same text field: localStorage.removeItem("noDownload")
+If you would like to enable AutoDownload again, follow the steps againg but paste the following text instead: localStorage.removeItem("noDownload")
